@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="tfXXSmpw2JX89ZCC9uEU">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="r_BeLeimN-Bi0XkjxK0o-3" edge="1" parent="1" source="r_BeLeimN-Bi0XkjxK0o-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="r_BeLeimN-Bi0XkjxK0o-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FSsqCP2nq9x9Ce1ItsBT-9" connectable="0" parent="r_BeLeimN-Bi0XkjxK0o-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Extract" vertex="1">
+          <mxGeometry relative="1" x="-0.7778" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_BeLeimN-Bi0XkjxK0o-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="CSV File - Customer" vertex="1">
+          <mxGeometry height="170" width="170" x="30" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="FSsqCP2nq9x9Ce1ItsBT-4" edge="1" parent="1" source="r_BeLeimN-Bi0XkjxK0o-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="FSsqCP2nq9x9Ce1ItsBT-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_BeLeimN-Bi0XkjxK0o-2" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Staging Area" vertex="1">
+          <mxGeometry height="170" width="170" x="310" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="FSsqCP2nq9x9Ce1ItsBT-2" edge="1" parent="1" source="FSsqCP2nq9x9Ce1ItsBT-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="r_BeLeimN-Bi0XkjxK0o-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="395" />
+              <mxPoint x="260" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FSsqCP2nq9x9Ce1ItsBT-10" connectable="0" parent="FSsqCP2nq9x9Ce1ItsBT-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Extract" vertex="1">
+          <mxGeometry relative="1" x="-0.8298" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FSsqCP2nq9x9Ce1ItsBT-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="CSV File Books" vertex="1">
+          <mxGeometry height="170" width="170" x="50" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="SCbvri53nYFpmBiS-uDe-2" edge="1" parent="1" source="FSsqCP2nq9x9Ce1ItsBT-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="r_BeLeimN-Bi0XkjxK0o-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SCbvri53nYFpmBiS-uDe-3" connectable="0" parent="SCbvri53nYFpmBiS-uDe-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Python Script" vertex="1">
+          <mxGeometry relative="1" x="-0.3385" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SCbvri53nYFpmBiS-uDe-4" edge="1" parent="1" source="FSsqCP2nq9x9Ce1ItsBT-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FSsqCP2nq9x9Ce1ItsBT-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="810" y="235.090909090909" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FSsqCP2nq9x9Ce1ItsBT-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Cleanse Data remove invalid customer IDs, cleansed inconsistent date formats" vertex="1">
+          <mxGeometry height="170" width="170" x="590" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="FSsqCP2nq9x9Ce1ItsBT-8" edge="1" parent="1" source="FSsqCP2nq9x9Ce1ItsBT-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="FSsqCP2nq9x9Ce1ItsBT-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FSsqCP2nq9x9Ce1ItsBT-5" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Join Tables By Customer ID&amp;nbsp;" vertex="1">
+          <mxGeometry height="170" width="170" x="1071" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="SCbvri53nYFpmBiS-uDe-7" edge="1" parent="1" source="FSsqCP2nq9x9Ce1ItsBT-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SCbvri53nYFpmBiS-uDe-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FSsqCP2nq9x9Ce1ItsBT-7" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Output Data" vertex="1">
+          <mxGeometry height="170" width="170" x="1300" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="SCbvri53nYFpmBiS-uDe-6" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Power BI Report" vertex="1">
+          <mxGeometry height="170" width="170" x="1540" y="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
